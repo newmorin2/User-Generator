@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react"
-
+import SearchUsers from "./SearchUser"
 function UserGenerator(){
     const [users,setUsers] = useState([])
     const countries = [...new Set(users.map((user)=> user.location.country))]
@@ -70,43 +70,13 @@ function UserGenerator(){
                 </div>
 
                 {/* Search and Filter Section */}
-                <div className="card search-card shadow-sm rounded-4 p-3 p-md-4 mb-5">
-
-                    <div className="row g-3 align-items-end">
-                        <div className="col-12 col-md-7">
-                            <label className="form-label fw-semibold">
-                                Search users
-                            </label>
-
-                            <input
-                                type="text"
-                                value={search}
-                                placeholder="Search by first or last name..."
-                                onChange={(event) => setSearch(event.target.value)}
-                                className="form-control form-control-lg search-input"
-                            />
-                        </div>
-
-                        <div className="col-12 col-md-5">
-                            <label className="form-label fw-semibold">
-                                Filter by country
-                            </label>
-                            <select
-                                value={dropdown}
-                                className="form-select form-select-lg"
-                                onChange={(event) => setDropdown(event.target.value)}
-                            >
-                                <option value="All">All Countries</option>
-
-                                {countries.map((country) => (
-                                    <option key={country} value={country}>
-                                        {country}
-                                    </option>
-                                ))}
-                            </select>
-                        </div>
-                    </div>
-                </div>
+                <SearchUsers
+    search={search}
+    setSearch={setSearch}
+    dropdown={dropdown}
+    setDropdown={setDropdown}
+    countries={countries}
+/>
 
                 {/* Results Heading */}
                 <div className="d-flex justify-content-between align-items-center mb-4">
