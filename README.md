@@ -1,16 +1,58 @@
-# React + Vite
+# Random User Generator
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that generates random user profiles using the [Random User API](https://randomuser.me/). It allows users to explore randomly generated people, search for specific users, and filter profiles by country.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Generate Users:** Fetches 10 random user profiles from the Random User API.
+- **Search Users:** Search for users by their first or last name.
+- **Filter by Country:** Filter displayed users based on their country.
+- **User Information:**
+- **Loading State:** Displays a loading indicator while fetching users.
+- **Error Handling:** Displays an error message if users cannot be fetched.
+- **Responsive Design:** Uses Bootstrap to provide a responsive layout for different screen sizes.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React
+- JavaScript
+- Bootstrap 
+- CSS
+- Random User API
 
-## Expanding the ESLint configuration
+## API Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+This project uses the Random User API to generate random user profiles.
+
+API endpoint:
+
+`https://randomuser.me/api/?results=10`
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone <https://github.com/newmorin2/User-Generator>
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd user-generator
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+### 4. Start the development server
+
+```bash
+npm run dev
+```
+
+Open the local URL provided in your terminal to view the application.
+
